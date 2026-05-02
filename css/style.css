@@ -1,0 +1,11 @@
+.card img:hover{
+    transform: scale(1.1);
+    transition: all .3s ease;
+}
+.card .photo{
+    height: 10rem !important;
+}
+
+.w-40{
+    width: 40% !important;
+}
