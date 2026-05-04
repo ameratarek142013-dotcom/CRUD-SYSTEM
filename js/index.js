@@ -178,7 +178,7 @@ function validation(elemnt){
 
   var text = elemnt.value
   var regex = {
-    productName : /^[A-Z][a-z]{2,10} {1}[A-Z][a-z]{2,10}$/ ,
+    productName : /^[A-Z][a-z]{2,10}$/ ,
     productPrice : /^\d{1,10}(\.\d{1,2})?$/,
     productCategory : /^(tv|mobile|electronics|screens)$/,
     productDescription : /^[\w\W\s]{3,150}$/
