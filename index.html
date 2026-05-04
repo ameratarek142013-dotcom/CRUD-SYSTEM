@@ -21,19 +21,22 @@
       </header>
       <!-- name -->
       <div class="form-floating my-4">
-        <input type="text" class="form-control" id="productName" placeholder="">
+        <input oninput="validation(this)" type="text" class="form-control" id="productName" placeholder="">
+        <p id="namemsg" class="alert alert-danger d-none ">the name product must content of 2 charectrs to 11 </p>
         <label for="productName">Product Name</label>
       </div>
 
       <!-- price  -->
       <div class="form-floating my-4">
-        <input type="number" class="form-control" id="productPrice" placeholder="">
+        <input oninput="validation(this)" type="number" class="form-control" id="productPrice" placeholder="">
+         <p id="pricemsg" class="alert alert-danger d-none ">invalid price </p>
         <label for="productPrice">Product Price</label>
       </div>
 
       <!-- category  -->
       <div class="form-floating my-4">
-        <input list="electronicList" type="text" class="form-control" id="productCategory" placeholder="">
+        <input oninput="validation(this)" list="electronicList" type="text" class="form-control" id="productCategory" placeholder="">
+        <p id="categorymsg" class="alert alert-danger d-none ">invalid category </p>
         <label for="productCategory">Product Caregory</label>
       </div>
       <datalist id="electronicList">
@@ -45,8 +48,9 @@
 
       <!-- description -->
       <div class="form-floating my-4">
-        <textarea type="text" id="productDescription" class="form-control" style="height: 6.25rem;"
+        <textarea oninput="validation(this)" type="text" id="productDescription" class="form-control" style="height: 6.25rem;"
           placeholder=""></textarea>
+          <p id="descmsg" class="alert alert-danger d-none ">invalid description </p>
         <label for="productDescription">Product Description</label>
 
       </div>
@@ -74,7 +78,7 @@
 
     <section class="bg-body-secondary shadow-lg">
       <div class="container py-3">
-        <div id="rowData" class="row">
+        <div id="rowData" class="row g-3">
           
 
         </div>
@@ -91,7 +95,7 @@
 
 
 
-
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
   <script src="js/index.js"></script>
   <script src="js/bootstrap.bundle.min.js"></script>
   <script src="js/all.min.js"></script>
